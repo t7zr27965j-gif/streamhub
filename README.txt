@@ -1,0 +1,2 @@
+StreamHub PWA
+Alle Dateien gemeinsam auf einem statischen HTTPS-Webhost veröffentlichen (z.B. GitHub Pages). Danach die veröffentlichte URL in Safari öffnen, Teilen > Zum Home-Bildschirm. Keine API-Schlüssel nötig. Videos benötigen Internet und die Erlaubnis zur Einbettung. Die App speichert Favoriten und Verlauf lokal. Keine plattformübergreifende Suche; die Links führen zur Suche der Anbieter. Nicht auf iOS getestet.
